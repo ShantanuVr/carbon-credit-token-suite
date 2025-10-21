@@ -1,0 +1,41 @@
+{
+  "name": "chain-core-contracts",
+  "version": "1.0.0",
+  "description": "Carbon Credit Token Suite - Production-quality smart contracts for carbon credit issuance, transfer, and retirement",
+  "main": "index.js",
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test",
+    "test:coverage": "forge coverage",
+    "test:gas": "forge test --gas-report",
+    "lint": "solhint 'contracts/**/*.sol'",
+    "lint:fix": "solhint 'contracts/**/*.sol' --fix",
+    "format": "prettier --write 'contracts/**/*.sol'",
+    "format:check": "prettier --check 'contracts/**/*.sol'",
+    "slither": "slither .",
+    "deploy:anvil": "forge script script/Deploy.s.sol --rpc-url anvil --broadcast",
+    "deploy:sepolia": "forge script script/Deploy.s.sol --rpc-url sepolia --broadcast --verify",
+    "deploy:amoy": "forge script script/Deploy.s.sol --rpc-url amoy --broadcast --verify",
+    "configure:anvil": "forge script script/Configure.s.sol --rpc-url anvil --broadcast",
+    "configure:sepolia": "forge script script/Configure.s.sol --rpc-url sepolia --broadcast",
+    "configure:amoy": "forge script script/Configure.s.sol --rpc-url amoy --broadcast"
+  },
+  "keywords": [
+    "carbon-credits",
+    "erc1155",
+    "sustainability",
+    "blockchain",
+    "solidity",
+    "foundry"
+  ],
+  "author": "Carbon Credit Token Suite",
+  "license": "MIT",
+  "devDependencies": {
+    "@prettier/plugin-solidity": "^0.0.1",
+    "prettier": "^3.0.0",
+    "solhint": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

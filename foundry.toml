@@ -1,0 +1,33 @@
+[profile.default]
+src = "contracts"
+out = "out"
+libs = ["lib"]
+solc = "0.8.24"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+verbosity = 2
+fuzz = { runs = 1000 }
+invariant = { runs = 256, depth = 15 }
+gas_reports = ["*"]
+gas_reports_ignore = ["forge-std/**", "openzeppelin-contracts/**"]
+
+# Chain configurations
+[rpc_endpoints]
+anvil = "http://127.0.0.1:8545"
+sepolia = "https://sepolia.infura.io/v3/${INFURA_API_KEY}"
+amoy = "https://polygon-amoy.infura.io/v3/${INFURA_API_KEY}"
+
+[etherscan]
+sepolia = { key = "${ETHERSCAN_API_KEY}", url = "https://api-sepolia.etherscan.io/" }
+amoy = { key = "${POLYGONSCAN_API_KEY}", url = "https://api-amoy.polygonscan.com/" }
+
+# Test configuration
+[profile.test]
+fuzz = { runs = 10000 }
+invariant = { runs = 1000, depth = 20 }
+
+# Coverage configuration
+[profile.coverage]
+fuzz = { runs = 1000 }
+invariant = { runs = 100, depth = 10 }

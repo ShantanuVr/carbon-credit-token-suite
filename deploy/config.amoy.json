@@ -1,0 +1,34 @@
+{
+  "admin": "0x1234567890123456789012345678901234567890",
+  "adapter": "0x2345678901234567890123456789012345678901",
+  "baseURI": "https://api.carboncredits.com/metadata/{id}.json",
+  "classes": [
+    {
+      "classId": "1001",
+      "uri": "https://api.carboncredits.com/metadata/1001.json",
+      "name": "Solar Farm C — Vintage 2024",
+      "description": "One carbon credit representing 1 tCO2e avoided from solar energy generation."
+    },
+    {
+      "classId": "1002", 
+      "uri": "https://api.carboncredits.com/metadata/1002.json",
+      "name": "Wind Farm A — Vintage 2024",
+      "description": "One carbon credit representing 1 tCO2e avoided from wind energy generation."
+    },
+    {
+      "classId": "1003",
+      "uri": "https://api.carboncredits.com/metadata/1003.json", 
+      "name": "Reforestation Project B — Vintage 2024",
+      "description": "One carbon credit representing 1 tCO2e sequestered through reforestation."
+    }
+  ],
+  "demo": {
+    "preMint": true,
+    "anchorEvidence": true,
+    "amounts": {
+      "solar": 10000,
+      "wind": 5000,
+      "reforestation": 7500
+    }
+  }
+}

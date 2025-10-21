@@ -1,0 +1,107 @@
+{
+  "name": "Wind Farm A — Vintage 2024",
+  "description": "One carbon credit representing 1 tCO2e avoided from wind energy generation. This credit is issued for the Wind Farm A project located in Texas, USA, which generates clean renewable energy and displaces fossil fuel-based electricity generation.",
+  "image": "https://api.carboncredits.com/images/wind-farm-a-2024.png",
+  "external_url": "https://registry.carboncredits.com/projects/WIND001",
+  "attributes": [
+    {
+      "trait_type": "projectIdHash",
+      "value": "0x8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "vintageStart",
+      "display_type": "date",
+      "value": 1704067200
+    },
+    {
+      "trait_type": "vintageEnd",
+      "display_type": "date",
+      "value": 1735689600
+    },
+    {
+      "trait_type": "methodology",
+      "value": "RE-WIND",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "factorRefHash",
+      "value": "0x9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "issuanceEvidence",
+      "value": "0xaf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6f",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "projectType",
+      "value": "Wind Energy",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "location",
+      "value": "Texas, USA",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "capacity",
+      "value": "100 MW",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "verificationStandard",
+      "value": "VCS",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "verificationBody",
+      "value": "SGS",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "issuanceDate",
+      "display_type": "date",
+      "value": 1704067200
+    },
+    {
+      "trait_type": "expiryDate",
+      "display_type": "date",
+      "value": 1767225600
+    },
+    {
+      "trait_type": "co2ePerCredit",
+      "value": "1.0",
+      "display_type": "string",
+      "unit": "tCO2e"
+    }
+  ],
+  "properties": {
+    "projectId": "WIND001",
+    "projectName": "Wind Farm A",
+    "projectDeveloper": "Wind Power Solutions",
+    "projectLocation": "Texas, USA",
+    "projectCoordinates": "31.9686,-99.9018",
+    "projectArea": "500 hectares",
+    "technology": "Onshore Wind",
+    "capacity": "100 MW",
+    "annualGeneration": "350,000 MWh",
+    "methodology": "RE-WIND",
+    "verificationStandard": "VCS",
+    "verificationBody": "SGS",
+    "verificationDate": "2024-02-15",
+    "issuanceDate": "2024-01-01",
+    "vintageYear": "2024",
+    "creditsIssued": 5000,
+    "creditsRetired": 0,
+    "creditsAvailable": 5000,
+    "co2eAvoided": 5000,
+    "co2ePerCredit": 1.0,
+    "offchainRef": "https://registry.carboncredits.com/projects/WIND001",
+    "certificateUrl": "https://registry.carboncredits.com/certificates/WIND001-2024.pdf",
+    "monitoringReport": "https://registry.carboncredits.com/reports/WIND001-2024-monitoring.pdf",
+    "verificationReport": "https://registry.carboncredits.com/reports/WIND001-2024-verification.pdf"
+  },
+  "animation_url": "https://api.carboncredits.com/animations/wind-farm-a-2024.mp4",
+  "youtube_url": "https://www.youtube.com/watch?v=wind-farm-a-2024"
+}

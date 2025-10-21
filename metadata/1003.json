@@ -1,0 +1,110 @@
+{
+  "name": "Reforestation Project B — Vintage 2024",
+  "description": "One carbon credit representing 1 tCO2e sequestered through reforestation activities. This credit is issued for the Reforestation Project B located in Brazil, which involves planting native tree species to restore degraded forest areas and sequester atmospheric carbon dioxide.",
+  "image": "https://api.carboncredits.com/images/reforestation-b-2024.png",
+  "external_url": "https://registry.carboncredits.com/projects/FOREST001",
+  "attributes": [
+    {
+      "trait_type": "projectIdHash",
+      "value": "0x8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f8f4f",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "vintageStart",
+      "display_type": "date",
+      "value": 1704067200
+    },
+    {
+      "trait_type": "vintageEnd",
+      "display_type": "date",
+      "value": 1735689600
+    },
+    {
+      "trait_type": "methodology",
+      "value": "RE-FOREST",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "factorRefHash",
+      "value": "0x9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f9f5f",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "issuanceEvidence",
+      "value": "0xaf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6faf6f",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "projectType",
+      "value": "Reforestation",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "location",
+      "value": "Brazil",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "area",
+      "value": "1000 hectares",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "verificationStandard",
+      "value": "VCS",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "verificationBody",
+      "value": "Rainforest Alliance",
+      "display_type": "string"
+    },
+    {
+      "trait_type": "issuanceDate",
+      "display_type": "date",
+      "value": 1704067200
+    },
+    {
+      "trait_type": "expiryDate",
+      "display_type": "date",
+      "value": 1767225600
+    },
+    {
+      "trait_type": "co2ePerCredit",
+      "value": "1.0",
+      "display_type": "string",
+      "unit": "tCO2e"
+    }
+  ],
+  "properties": {
+    "projectId": "FOREST001",
+    "projectName": "Reforestation Project B",
+    "projectDeveloper": "Forest Restoration Inc",
+    "projectLocation": "Brazil",
+    "projectCoordinates": "-14.2350,-51.9253",
+    "projectArea": "1000 hectares",
+    "technology": "Native Tree Planting",
+    "treesPlanted": 500000,
+    "treeSpecies": "Mixed Native Species",
+    "methodology": "RE-FOREST",
+    "verificationStandard": "VCS",
+    "verificationBody": "Rainforest Alliance",
+    "verificationDate": "2024-03-15",
+    "issuanceDate": "2024-01-01",
+    "vintageYear": "2024",
+    "creditsIssued": 7500,
+    "creditsRetired": 0,
+    "creditsAvailable": 7500,
+    "co2eSequestered": 7500,
+    "co2ePerCredit": 1.0,
+    "offchainRef": "https://registry.carboncredits.com/projects/FOREST001",
+    "certificateUrl": "https://registry.carboncredits.com/certificates/FOREST001-2024.pdf",
+    "monitoringReport": "https://registry.carboncredits.com/reports/FOREST001-2024-monitoring.pdf",
+    "verificationReport": "https://registry.carboncredits.com/reports/FOREST001-2024-verification.pdf",
+    "satelliteImagery": "https://registry.carboncredits.com/satellite/FOREST001-2024.png",
+    "biodiversityImpact": "High",
+    "communityBenefits": "Local employment, ecosystem restoration"
+  },
+  "animation_url": "https://api.carboncredits.com/animations/reforestation-b-2024.mp4",
+  "youtube_url": "https://www.youtube.com/watch?v=reforestation-b-2024"
+}
